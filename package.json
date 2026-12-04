@@ -1,0 +1,16 @@
+{
+  "name": "personal-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch-path=src --watch-path=articles --watch-path=build.js build.js --drafts --serve",
+    "build": "node build.js",
+    "check": "node build.js --strict"
+  },
+  "dependencies": {
+    "marked": "^18.4.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

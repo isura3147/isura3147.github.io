@@ -1,0 +1,7 @@
+node_modules/
+dist/
+mockups/
+originals/
+.DS_Store
+.env
+.env.*
