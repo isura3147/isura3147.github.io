@@ -44,7 +44,7 @@ const fill = (template, values) =>
   template.replace(/\{\{(\w+)\}\}/g, (whole, name) => (name in values ? values[name] : whole));
 
 const monthYear = new Intl.DateTimeFormat('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' });
-const fullDate = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const fullDate = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });   // same short month as the lists
 
 // ---------- reading one article ----------
 
